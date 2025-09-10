@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+                   0 A=                   4, B=                 512, greater=0, lesser=1, equal=0
+                   5 A=                   6, B=                   5, greater=1, lesser=0, equal=0
+                  10 A=                   7, B=                   7, greater=0, lesser=0, equal=1
+$finish called at time : 15 ns : File "C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sim_1/new/comparator_test.v" Line 37

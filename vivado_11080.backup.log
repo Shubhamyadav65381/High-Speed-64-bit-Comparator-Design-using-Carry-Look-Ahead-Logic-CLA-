@@ -1,0 +1,474 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu May  8 09:37:02 2025
+# Process ID         : 11080
+# Current directory  : C:/Users/shubh/OneDrive/Desktop/comparator_64_bit
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent20272 C:\Users\shubh\OneDrive\Desktop\comparator_64_bit\comparator_64_bit.xpr
+# Log file           : C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/vivado.log
+# Journal file       : C:/Users/shubh/OneDrive/Desktop/comparator_64_bit\vivado.jou
+# Running On         : Shubham
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 8269 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 16859 MB
+# Available Virtual  : 7338 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/Bhedraj_Sahu/college_project/comparator_64_bit' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'comparator_test'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'comparator_test' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj comparator_test_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/carry_look_ahead.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module carry_look_ahead
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/comparator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module comparator
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sim_1/new/comparator_test.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module comparator_test
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot comparator_test_behav xil_defaultlib.comparator_test xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot comparator_test_behav xil_defaultlib.comparator_test xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.carry_look_ahead
+Compiling module xil_defaultlib.comparator
+Compiling module xil_defaultlib.comparator_test
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot comparator_test_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "comparator_test_behav -key {Behavioral:sim_1:Functional:comparator_test} -tclbatch {comparator_test.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source comparator_test.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+                   0 A=                   4, B=                 512, greater=0, lesser=1, equal=0
+                   5 A=                   6, B=                   5, greater=1, lesser=0, equal=0
+                  10 A=                   7, B=                   7, greater=0, lesser=0, equal=1
+$finish called at time : 15 ns : File "C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sim_1/new/comparator_test.v" Line 37
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'comparator_test_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1257.125 ; gain = 18.363
+synth_design -top comparator -part xc7k70tfbv676-1 -lint 
+Command: synth_design -top comparator -part xc7k70tfbv676-1 -lint
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3628
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1722.402 ; gain = 457.996
+---------------------------------------------------------------------------------
+Clean up Linter database...
+INFO: [Synth 8-6157] synthesizing module 'comparator' [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/comparator.v:22]
+INFO: [Synth 8-6157] synthesizing module 'carry_look_ahead' [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/carry_look_ahead.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'carry_look_ahead' (1#1) [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/carry_look_ahead.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'comparator' (2#1) [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/comparator.v:22]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1934.438 ; gain = 670.031
+---------------------------------------------------------------------------------
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Thu May  8 09:39:42 2025
+| Host         : Shubham running 64-bit major release  (build 9200)
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+RTL Linter Report
+
+Table of Contents
+-----------------
+1. Summary
+
+1. Summary
+----------
+
++-----------+----------+--------------+----------+
+| Rule ID   | Severity | # Violations | # Waived |
++-----------+----------+--------------+----------+
+| ASSIGN-10 | WARNING  | 1            | 0        |
++-----------+----------+--------------+----------+
+
+
+WARNING: [Synth 37-125] [ASSIGN-10]Some bits in IO 'Cin' are not read. First unread bit index is 0. 
+RTL Name 'Cin', Hierarchy 'comparator', File 'comparator.v', Line 24.
+INFO: [Synth 37-85] Total of 1 linter message(s) generated.
+INFO: [Synth 37-45] Linter Run Finished!
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1934.438 ; gain = 670.031
+INFO: [Common 17-83] Releasing license: Synthesis
+11 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1934.438 ; gain = 677.312
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+Command: synth_design -rtl -rtl_skip_mlo -name rtl_1
+Starting synth_design
+Using part: xc7k70tfbv676-1
+Top: comparator
+INFO: [Device 21-403] Loading part xc7k70tfbv676-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1938.473 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'comparator' [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/comparator.v:22]
+INFO: [Synth 8-6157] synthesizing module 'carry_look_ahead' [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/carry_look_ahead.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'carry_look_ahead' (0#1) [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/carry_look_ahead.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'comparator' (0#1) [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/comparator.v:22]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2121.922 ; gain = 183.449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2142.117 ; gain = 203.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2142.117 ; gain = 203.645
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 2150.090 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2254.941 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 2393.637 ; gain = 455.164
+8 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 2393.637 ; gain = 459.199
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+report_drc -name drc_1 -ruledecks {default}
+Command: report_drc -name drc_1 -ruledecks default
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+report_drc completed successfully
+report_ssn -name ssn_1
+CRITICAL WARNING: [Designutils 20-874] The following port(s) are unplaced. SSN analysis is incomplete until all ports are placed.
+    1. is_equal
+    2. is_greater
+    3. is_lesser
+
+INFO: [Designutils 20-1021] SSN analysis is only relevant to output and bidirectional ports.  Input ports are not used in the analysis, and are not shown in the Noise report.
+    1. A
+    2. B
+    3. Cin
+
+INFO: [Coretcl 2-1142] Start SSN Analysis...
+WARNING: [Coretcl 2-1256] Assumes 'commercial' temperature grade for elaborated designs.  Please rerun SSN analysis after synthesis for improved accuracy.
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'comparator_test'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'comparator_test' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj comparator_test_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot comparator_test_behav xil_defaultlib.comparator_test xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot comparator_test_behav xil_defaultlib.comparator_test xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "comparator_test_behav -key {Behavioral:sim_1:Functional:comparator_test} -tclbatch {comparator_test.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source comparator_test.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+                   0 A=                   4, B=                 512, greater=0, lesser=1, equal=0
+                   5 A=                   6, B=                   5, greater=1, lesser=0, equal=0
+                  10 A=                   7, B=                   7, greater=0, lesser=0, equal=1
+$finish called at time : 15 ns : File "C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sim_1/new/comparator_test.v" Line 37
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'comparator_test_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2519.422 ; gain = 1.453
+launch_runs synth_1 -jobs 4
+WARNING: [Vivado 12-7122] Auto Incremental Compile:: No reference checkpoint was found in run synth_1. Auto-incremental flow will not be run, the standard flow will be run instead.
+[Thu May  8 10:18:05 2025] Launched synth_1...
+Run output will be captured here: C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 4
+[Thu May  8 10:19:11 2025] Launched impl_1...
+Run output will be captured here: C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.runs/impl_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7k70tfbv676-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2552.395 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 16 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2574.289 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+report_clock_interaction -delay_type min_max -significant_digits 3 -name timing_1
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+create_dataflow_design
+INFO: [Vivado_Tcl 4-1924] Creating dataflow design from design 'synth_1'. Use the current_design command to change the design from which dataflow design is created.
+INFO: [Implflow 47-2768] Generation of Dataflow netlist complete, took 0 seconds
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3238.758 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3293.902 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+current_design synth_1
+report_power -name {power_1}
+Command: report_power -name power_1
+WARNING: [Power 33-232] No user defined clocks were found in the design! Power estimation will be inaccurate until this is corrected.
+Resolution: Please specify clocks using create_clock/create_generated_clock for sequential elements. For pure combinatorial circuits, please specify a virtual clock, otherwise the vectorless estimation might be inaccurate
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+0 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_utilization -name utilization_1
+synth_design -top comparator -part xc7k70tfbv676-1 -lint 
+Command: synth_design -top comparator -part xc7k70tfbv676-1 -lint
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3535.309 ; gain = 131.449
+---------------------------------------------------------------------------------
+Clean up Linter database...
+INFO: [Synth 8-6157] synthesizing module 'comparator' [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/comparator.v:22]
+INFO: [Synth 8-6157] synthesizing module 'carry_look_ahead' [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/carry_look_ahead.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'carry_look_ahead' (1#1) [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/carry_look_ahead.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'comparator' (2#1) [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/comparator.v:22]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 3741.820 ; gain = 337.961
+---------------------------------------------------------------------------------
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Thu May  8 10:21:41 2025
+| Host         : Shubham running 64-bit major release  (build 9200)
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+RTL Linter Report
+
+Table of Contents
+-----------------
+1. Summary
+
+1. Summary
+----------
+
++-----------+----------+--------------+----------+
+| Rule ID   | Severity | # Violations | # Waived |
++-----------+----------+--------------+----------+
+| ASSIGN-10 | WARNING  | 1            | 0        |
++-----------+----------+--------------+----------+
+
+
+WARNING: [Synth 37-125] [ASSIGN-10]Some bits in IO 'Cin' are not read. First unread bit index is 0. 
+RTL Name 'Cin', Hierarchy 'comparator', File 'comparator.v', Line 24.
+INFO: [Synth 37-85] Total of 1 linter message(s) generated.
+INFO: [Synth 37-45] Linter Run Finished!
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 3751.293 ; gain = 347.434
+INFO: [Common 17-83] Releasing license: Synthesis
+9 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 3751.293 ; gain = 347.434
+synth_design -top comparator -part xc7k70tfbv676-1 -lint 
+Command: synth_design -top comparator -part xc7k70tfbv676-1 -lint
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 3752.016 ; gain = 0.723
+---------------------------------------------------------------------------------
+Clean up Linter database...
+INFO: [Synth 8-6157] synthesizing module 'comparator' [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/comparator.v:22]
+INFO: [Synth 8-6157] synthesizing module 'carry_look_ahead' [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/carry_look_ahead.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'carry_look_ahead' (1#1) [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/carry_look_ahead.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'comparator' (2#1) [C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sources_1/new/comparator.v:22]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 3752.016 ; gain = 0.723
+---------------------------------------------------------------------------------
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Thu May  8 10:47:10 2025
+| Host         : Shubham running 64-bit major release  (build 9200)
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+RTL Linter Report
+
+Table of Contents
+-----------------
+1. Summary
+
+1. Summary
+----------
+
++-----------+----------+--------------+----------+
+| Rule ID   | Severity | # Violations | # Waived |
++-----------+----------+--------------+----------+
+| ASSIGN-10 | WARNING  | 1            | 0        |
++-----------+----------+--------------+----------+
+
+
+WARNING: [Synth 37-125] [ASSIGN-10]Some bits in IO 'Cin' are not read. First unread bit index is 0. 
+RTL Name 'Cin', Hierarchy 'comparator', File 'comparator.v', Line 24.
+INFO: [Synth 37-85] Total of 1 linter message(s) generated.
+INFO: [Synth 37-45] Linter Run Finished!
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 3769.719 ; gain = 18.426
+INFO: [Common 17-83] Releasing license: Synthesis
+9 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 3769.719 ; gain = 18.426
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'comparator_test'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'comparator_test' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj comparator_test_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot comparator_test_behav xil_defaultlib.comparator_test xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot comparator_test_behav xil_defaultlib.comparator_test xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "comparator_test_behav -key {Behavioral:sim_1:Functional:comparator_test} -tclbatch {comparator_test.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source comparator_test.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+                   0 A=                   4, B=                 512, greater=0, lesser=1, equal=0
+                   5 A=                   6, B=                   5, greater=1, lesser=0, equal=0
+                  10 A=                   7, B=                   7, greater=0, lesser=0, equal=1
+$finish called at time : 15 ns : File "C:/Users/shubh/OneDrive/Desktop/comparator_64_bit/comparator_64_bit.srcs/sim_1/new/comparator_test.v" Line 37
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'comparator_test_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 3789.859 ; gain = 5.711
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu May  8 11:28:34 2025...

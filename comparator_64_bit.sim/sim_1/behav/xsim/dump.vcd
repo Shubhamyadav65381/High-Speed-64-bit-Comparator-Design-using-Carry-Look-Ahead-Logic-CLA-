@@ -1,0 +1,116 @@
+$date
+   Fri May 23 10:23:03 2025
+$end
+
+$version
+  2024.2.0
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module comparator_test $end
+$var reg 64 ! A [63:0] $end
+$var reg 64 " B [63:0] $end
+$var reg 1 # Cin $end
+$var wire 1 $ is_lesser $end
+$var wire 1 % is_greater $end
+$var wire 1 & is_equal $end
+$scope module DUT $end
+$var wire 64 ' A [63:0] $end
+$var wire 64 ( B [63:0] $end
+$var wire 1 ) Cin $end
+$var reg 1 * is_lesser $end
+$var reg 1 + is_greater $end
+$var reg 1 , is_equal $end
+$var wire 64 - B_inverted [63:0] $end
+$var wire 64 . Sum [63:0] $end
+$var wire 1 / Cout $end
+$scope module G1 $end
+$var wire 64 ' A [63:0] $end
+$var wire 64 - B [63:0] $end
+$var wire 1 0 Cin $end
+$var wire 64 . Sum [63:0] $end
+$var wire 1 / Cout $end
+$var wire 64 1 p [63:0] $end
+$var wire 64 2 g [63:0] $end
+$var reg 65 3 carry [64:0] $end
+$var integer 32 4 i [31:0] $end
+$var integer 32 5 j [31:0] $end
+$var integer 32 6 k [31:0] $end
+$var reg 1 7 temp_product $end
+$var reg 1 8 temp_sum $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+b100 !
+b1000000000 "
+x#
+1$
+0%
+0&
+b100 '
+b1000000000 (
+x)
+1*
+0+
+0,
+b1111111111111111111111111111111111111111111111111111111000000000 -
+b1111111111111111111111111111111111111111111111111111111000000100 .
+0/
+00
+b1111111111111111111111111111111111111111111111111111111000000100 1
+b0 2
+b0 3
+b1000000 4
+b1000000 5
+b111111 6
+07
+08
+$end
+
+#5000
+b110 !
+b101 "
+0$
+1%
+b110 '
+b101 (
+0*
+1+
+b1111111111111111111111111111111111111111111111111111111111111011 -
+b1 .
+1/
+b1111111111111111111111111111111111111111111111111111111111111101 1
+b10 2
+b11111111111111111111111111111111111111111111111111111111111111100 3
+b1000000 4
+b1000000 5
+b111111 6
+07
+18
+
+#10000
+b111 !
+b111 "
+0%
+1&
+b111 '
+b111 (
+0+
+1,
+b1111111111111111111111111111111111111111111111111111111111111001 -
+b0 .
+b1111111111111111111111111111111111111111111111111111111111111110 1
+b1 2
+b11111111111111111111111111111111111111111111111111111111111111110 3
+b1000000 4
+b1000000 5
+b111111 6
+07
+18
